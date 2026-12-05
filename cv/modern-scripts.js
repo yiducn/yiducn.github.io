@@ -504,12 +504,19 @@ const papersData = {
         year: 2011, sort_year: 2011, direction: 'others', type: 'journal', meta: '', url: ''
     },
     ], conference: [
+        {
+        id: 'COLD-036',
+        title: 'Not All Labels Need the Same Semantics: Label-Aware Semantic Anchoring for Heterogeneous Graph Multi-Label Classification',
+        authors: 'Chenghao Zhang, Qingqing Long, Ludi Wang, Wenjuan Cui, Jianjun Yu*, Yi Du*.',
+        venue: 'The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027).',
+        year: 2027, sort_year: 2027, direction: 'knowledge-graph', type: 'conference', meta: '(CCF Rank A)', url: '.'
+    },
     {
         id: 'COLD-035',
         title: 'LightOff-T50: Benchmarking MLLMs for Threshold-Derived Metric Extraction from Scientic Charts',
         authors: 'Zheng Lv, Cheng Rao, Zeshu Zhang, Yi Du, Yuanchun Zhou, Wenjuan Cui.',
         venue: '33rd International Conference on Multimedia Modeling (MMM 2027).',
-        year: 2027, sort_year: 2027, direction: 'knowledge-graph', type: 'conference', meta: '', url: '.'
+        year: 2027, sort_year: 2027, direction: 'knowledge-graph', type: 'conference', meta: '(CCF Rank C)', url: '.'
     },{
         id: 'COLD-034',
         title: 'PreSL: Document Level Pre-training of Scientific Literature via Self-supervised Learning',
